@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analytics - Dashboard Sala de Corte</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Arial", sans-serif;
+        background-color: #f5f5f5;
+        padding: 40px 20px;
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        background-color: white;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 40px;
+        font-size: 32px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        table-layout: fixed;
+      }
+
+      th {
+        background-color: #ffffff;
+        padding: 20px;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        color: #333;
+        border-bottom: 2px solid #ddd;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      td {
+        padding: 18px 20px;
+        text-align: center;
+        border-bottom: 1px solid #f0f0f0;
+        font-size: 16px;
+        color: #555;
+      }
+
+      td.commento {
+        text-align: left;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+
+      td:first-child {
+        text-align: left;
+        padding-left: 20px;
+      }
+
+      th:first-child {
+        text-align: left;
+        padding-left: 20px;
+      }
+
+      tr:hover {
+        background-color: #f9f9f9;
+      }
+
+      .summary-row {
+        background-color: #f5f5f5 !important;
+        font-weight: bold;
+      }
+
+      .summary-row td {
+        padding: 22px 20px;
+        font-size: 18px;
+        color: #333;
+        border-top: 2px solid #ddd;
+      }
+
+      .total-row {
+        background-color: #e8e8e8 !important;
+      }
+
+      .total-row td {
+        font-size: 18px;
+        font-weight: bold;
+        color: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Análisis Creytex Octubre 2025</h1>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 10%">DÍA</th>
+            <th style="width: 15%">METROS<br />CORTADOS</th>
+            <th style="width: 15%">EFICIENCIA<br />CORTE</th>
+            <th style="width: 60%">COMENTARIO</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1 mié</td>
+            <td>2460</td>
+            <td>32%</td>
+            <td class="commento"></td>
+          </tr>
+          <tr>
+            <td>2 jue</td>
+            <td>2569</td>
+            <td>36%</td>
+            <td class="commento"></td>
+          </tr>
+          <tr>
+            <td>3 vie</td>
+            <td>2015</td>
+            <td>36%</td>
+            <td class="commento"></td>
+          </tr>
+          <tr>
+            <td>4 sáb</td>
+            <td>1351</td>
+            <td>25%</td>
+            <td class="commento"></td>
+          </tr>
+          <tr>
+            <td>5 lun</td>
+            <td>2159</td>
+            <td>31%</td>
+            <td class="commento">
+              Últimos 5 días (1-5): <strong>Total</strong> 10.554m,
+              <strong>Media</strong> 2.111m/día,
+              <strong>Eficiencia Media</strong> 32%.<br /><br />Se observa una
+              gran variabilidad: el sábado (día 4) registra el mínimo con solo
+              1.351m (25%), mientras que el jueves alcanzó el pico de 2.569m
+              (36%). La producción del fin de semana resulta notablemente
+              inferior.
+            </td>
+          </tr>
+          <tr>
+            <td>7 mar</td>
+            <td>2121</td>
+            <td>33%</td>
+            <td class="commento">
+              Últimos 5 días (3-7): <strong>Total</strong> 9.667m,
+              <strong>Media</strong> 1.933m/día,
+              <strong>Eficiencia Media</strong> 32%.<br /><br />En descenso
+              respecto al período anterior. El sábado tuvo un rendimiento muy
+              bajo (1.351m), arrastrando hacia abajo el promedio general. La
+              eficiencia se mantiene estable alrededor del 32%.
+            </td>
+          </tr>
+          <tr>
+            <td>8 mié</td>
+            <td>2758</td>
+            <td>38%</td>
+            <td class="commento">
+              Últimos 5 días (4-8): <strong>Total</strong> 10.388m,
+              <strong>Media</strong> 2.078m/día,
+              <strong>Eficiencia Media</strong> 34%.<br /><br />Notable mejora:
+              la semana comienza con excelentes resultados. Hoy se registra un
+              pico de producción (2.758m, 38%), señal positiva tras el período
+              de descenso. Rendimiento en crecimiento.
+            </td>
+          </tr>
+          <tr>
+            <td>9 jue</td>
+            <td>2842</td>
+            <td>42%</td>
+            <td class="commento">
+              Últimos 5 días (5-9): <strong>Total</strong> 11.881m,
+              <strong>Media</strong> 2.376m/día,
+              <strong>Eficiencia Media</strong> 37%.<br /><br />¡Tendencia muy
+              positiva! Hoy se alcanza el récord del mes con 2.842m y 42% de
+              eficiencia. La producción está en fuerte crecimiento y también la
+              eficiencia supera significativamente el promedio mensual.
+            </td>
+          </tr>
+          <tr>
+            <td>10 vie</td>
+            <td>1881</td>
+            <td>35%</td>
+            <td class="commento">
+              Últimos 5 días (7-10): <strong>Total</strong> 11.723m,
+              <strong>Media</strong> 2.345m/día,
+              <strong>Eficiencia Media</strong> 37%.<br /><br />Rendimiento
+              sólido a pesar del descenso de hoy. Los últimos días mantienen
+              niveles altos de productividad. La eficiencia media permanece muy
+              por encima del estándar mensual del 34%.
+            </td>
+          </tr>
+          <tr>
+            <td>11 sáb</td>
+            <td>2179</td>
+            <td>41%</td>
+            <td class="commento">
+              Últimos 5 días (8-11): <strong>Total</strong> 11.781m,
+              <strong>Media</strong> 2.356m/día,
+              <strong>Eficiencia Media</strong> 39%.<br /><br />¡Período
+              excelente! El sábado sorprende positivamente con 2.179m (41%), en
+              marcado contraste con el sábado anterior. La eficiencia media es
+              la más alta registrada hasta ahora.
+            </td>
+          </tr>
+          <tr>
+            <td>14 mar</td>
+            <td>2688</td>
+            <td>40%</td>
+            <td class="commento">
+              Últimos 5 días (10-14): <strong>Total</strong> 11.569m,
+              <strong>Media</strong> 2.314m/día,
+              <strong>Eficiencia Media</strong> 38%.<br /><br />Rendimiento
+              estable y por encima de la media. Tras el fin de semana (días
+              12-13 no laborables) se retoma con buen ritmo. La productividad
+              permanece elevada y la eficiencia se sitúa en niveles óptimos.
+            </td>
+          </tr>
+          <tr>
+            <td>15 mié</td>
+            <td>3027</td>
+            <td>41%</td>
+            <td class="commento">
+              Últimos 5 días (11-15): <strong>Total</strong> 12.501m,
+              <strong>Media</strong> 2.500m/día,
+              <strong>Eficiencia Media</strong> 39%.<br /><br />¡Nuevo récord
+              diario! Hoy 3.027m representan el máximo absoluto del mes. El
+              promedio de los últimos 5 días es excepcional. Tendencia muy
+              positiva que confirma el excelente momento productivo.
+            </td>
+          </tr>
+          <tr>
+            <td>16 jue</td>
+            <td>2189</td>
+            <td>34%</td>
+            <td class="commento">
+              Últimos 5 días (14-16): <strong>Total</strong> 11.863m,
+              <strong>Media</strong> 2.373m/día,
+              <strong>Eficiencia Media</strong> 38%.<br /><br />Pequeño descenso
+              tras el récord de ayer, pero la media permanece alta. Rendimiento
+              aún por encima del estándar. La eficiencia baja ligeramente pero
+              se mantiene en línea con los objetivos. Período globalmente
+              positivo.
+            </td>
+          </tr>
+          <tr>
+            <td>17 vie</td>
+            <td>1860</td>
+            <td>41%</td>
+            <td class="commento">
+              Últimos 5 días (14-17): <strong>Total</strong> 11.624m,
+              <strong>Media</strong> 2.325m/día,
+              <strong>Eficiencia Media</strong> 39%.<br /><br />Viernes con
+              producción reducida pero eficiencia alta (41%). Se confirma la
+              tendencia de fin de semana con volúmenes más bajos pero buena
+              calidad del trabajo. Media del período aún excelente.
+            </td>
+          </tr>
+          <tr>
+            <td>18 sáb</td>
+            <td>1737</td>
+            <td>33%</td>
+            <td class="commento">
+              Últimos 5 días (15-18): <strong>Total</strong> 11.501m,
+              <strong>Media</strong> 2.300m/día,
+              <strong>Eficiencia Media</strong> 38%.<br /><br />Sábado con
+              producción contenida. El dato de hoy está dentro de la norma para
+              el fin de semana. La media de los últimos 5 días permanece óptima
+              gracias al pico del día 15. Período sólido y constante.
+            </td>
+          </tr>
+          <tr>
+            <td>20 lun</td>
+            <td>2090</td>
+            <td>33%</td>
+            <td class="commento">
+              Últimos 5 días (17-21): <strong>Total</strong> 9.749m,
+              <strong>Media</strong> 1.950m/día,
+              <strong>Eficiencia Media</strong> 36%.<br /><br />Retorno tras el
+              fin de semana con producción en la norma. La media desciende
+              respecto a los días anteriores debido a los volúmenes reducidos
+              del fin de semana. La eficiencia se mantiene buena al 36%.
+            </td>
+          </tr>
+          <tr>
+            <td>21 mar</td>
+            <td>2062</td>
+            <td>39%</td>
+            <td class="commento">
+              Últimos 5 días (18-21): <strong>Total</strong> 9.856m,
+              <strong>Media</strong> 1.971m/día,
+              <strong>Eficiencia Media</strong> 36%.<br /><br />Rendimiento
+              estable con buena eficiencia (39%). Se mantiene un ritmo constante
+              aunque la media del período está influenciada por los datos del
+              fin de semana. Producción en el promedio mensual.
+            </td>
+          </tr>
+          <tr>
+            <td>22 mié</td>
+            <td>1037</td>
+            <td>14%</td>
+            <td class="commento">
+              Últimos 5 días (20-22): <strong>Total</strong> 9.290m,
+              <strong>Media</strong> 1.858m/día,
+              <strong>Eficiencia Media</strong> 32%.<br /><br />ATENCIÓN:
+              Criticidad detectada hoy con solo 1.037m (14% eficiencia), dato
+              anómalo que requiere verificación. Posible parada de máquina o
+              problema técnico. Media del período penalizada.
+            </td>
+          </tr>
+          <tr>
+            <td>23 jue</td>
+            <td>2034</td>
+            <td>34%</td>
+            <td class="commento">
+              Últimos 5 días (21-23): <strong>Total</strong> 8.230m,
+              <strong>Media</strong> 1.646m/día,
+              <strong>Eficiencia Media</strong> 30%.<br /><br />Recuperación
+              tras la criticidad de ayer. Hoy se vuelve a niveles normales
+              (2.034m, 34%), pero la media de los últimos 5 días es la más baja
+              del mes debido a la anomalía del día 22.
+            </td>
+          </tr>
+          <tr>
+            <td>24 vie</td>
+            <td>1067</td>
+            <td>21%</td>
+            <td class="commento">
+              Últimos 5 días (22-24): <strong>Total</strong> 7.205m,
+              <strong>Media</strong> 1.441m/día,
+              <strong>Eficiencia Media</strong> 27%.<br /><br />ALERTA: Segundo
+              día crítico consecutivo con solo 1.067m (21%). Situación
+              preocupante que requiere intervención inmediata. Podría haber un
+              problema técnico persistente. Media del período muy por debajo del
+              estándar.
+            </td>
+          </tr>
+          <tr>
+            <td>25 sáb</td>
+            <td>1005</td>
+            <td>39%</td>
+            <td class="commento">
+              Últimos 5 días (23-25): <strong>Total</strong> 7.207m,
+              <strong>Media</strong> 1.441m/día,
+              <strong>Eficiencia Media</strong> 31%.<br /><br />Sábado con
+              volúmenes muy bajos (1.005m) pero eficiencia sorprendentemente
+              alta (39%). El período está fuertemente influenciado por las
+              criticidades de los días 22-24. Necesario monitoreo.
+            </td>
+          </tr>
+          <tr>
+            <td>27 lun</td>
+            <td>2011</td>
+            <td>29%</td>
+            <td class="commento">
+              Últimos 5 días (24-28): <strong>Total</strong> 8.597m,
+              <strong>Media</strong> 1.719m/día,
+              <strong>Eficiencia Media</strong> 32%.<br /><br />Inicio de semana
+              con producción aceptable (2.011m) pero eficiencia por debajo de la
+              media (29%). El período aún resiente las criticidades de los días
+              22-24. Se observa una lenta recuperación hacia valores normales.
+            </td>
+          </tr>
+          <tr>
+            <td>28 mar</td>
+            <td>2519</td>
+            <td>37%</td>
+            <td class="commento">
+              Últimos 5 días (25-28): <strong>Total</strong> 9.188m,
+              <strong>Media</strong> 1.838m/día,
+              <strong>Eficiencia Media</strong> 34%.<br /><br />Buena
+              recuperación con 2.519m y 37% de eficiencia. La producción vuelve
+              a niveles aceptables. La media del período comienza a mejorar pero
+              permanece por debajo del estándar mensual. Señales positivas de
+              recuperación.
+            </td>
+          </tr>
+          <tr>
+            <td>29 mié</td>
+            <td>1355</td>
+            <td>33%</td>
+            <td class="commento">
+              Últimos 5 días (27-29): <strong>Total</strong> 10.173m,
+              <strong>Media</strong> 2.035m/día,
+              <strong>Eficiencia Media</strong> 33%.<br /><br />Hoy producción
+              por debajo de la media (1.355m) pero eficiencia estable.
+              Globalmente el período de los últimos 5 días muestra una
+              recuperación: la media vuelve a superar los 2.000m/día. Evolución
+              en mejora.
+            </td>
+          </tr>
+          <tr>
+            <td>30 jue</td>
+            <td>2288</td>
+            <td>34%</td>
+            <td class="commento">
+              Últimos 5 días (28-30): <strong>Total</strong> 10.681m,
+              <strong>Media</strong> 2.136m/día,
+              <strong>Eficiencia Media</strong> 34%.<br /><br />Rendimiento en
+              línea con los objetivos. Hoy buena producción (2.288m, 34%). La
+              media de los últimos 5 días retorna a los niveles estándar del
+              mes. Situación normalizada tras las criticidades anteriores.
+            </td>
+          </tr>
+          <tr>
+            <td>31 vie</td>
+            <td>1694</td>
+            <td>32%</td>
+            <td class="commento">
+              Últimos 5 días (29-31): <strong>Total</strong> 9.867m,
+              <strong>Media</strong> 1.973m/día,
+              <strong>Eficiencia Media</strong> 33%.<br /><br />Fin de mes con
+              volúmenes típicos del viernes (1.694m, 32%). La media de los
+              últimos 5 días es aceptable aunque por debajo del estándar. El mes
+              se cierra con una recuperación parcial tras las dificultades de la
+              semana 22-25.
+            </td>
+          </tr>
+          <tr class="summary-row">
+            <td>MEDIA</td>
+            <td>2038</td>
+            <td>34%</td>
+            <td class="commento"></td>
+          </tr>
+          <tr class="summary-row total-row">
+            <td>TOTAL</td>
+            <td>52998</td>
+            <td>34%</td>
+            <td class="commento"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
+
